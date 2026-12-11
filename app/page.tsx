@@ -2,6 +2,7 @@ import { BIO, EXPERIENCES, LINKS, NAME } from "@/data/home";
 import { Briefcase, Github, Linkedin, Mail } from "lucide-react";
 import Image from "next/image";
 import Timeline from "@/components/Timeline";
+import { withBasePath } from "@/lib/site-path";
 
 export default function Home() {
   const [firstName, ...restOfName] = NAME.split(" ");
@@ -10,10 +11,11 @@ export default function Home() {
     <div className="sm:px-8">
       <div className="flex flex-col items-center justify-center gap-4 pb-6 md:flex-row md:gap-8">
         <Image
-          src="/images/profile_pic.jpg"
+          src={withBasePath("/images/profile_pic.webp")}
           alt={NAME}
           width={224}
           height={224}
+          priority
           className="size-56 shrink-0 rounded-full object-cover object-[center_25%] shadow-md md:size-80"
         />
 

@@ -15,7 +15,7 @@ Open [localhost:3000](http://localhost:3000).
 
 ## Build the static site
 
-Stop the dev server with `Ctrl+C`, then generate the site in `out/`.
+Stop the dev server with `Ctrl+C`, then build the GitHub Pages site for `/MyWebsite/`. Publish the contents of `out/`.
 
 ```sh
 npm run build

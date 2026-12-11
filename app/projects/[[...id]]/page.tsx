@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects } from "@/data/portfolio";
+import { withBasePath } from "@/lib/site-path";
 
 export const dynamicParams = false;
 
@@ -25,7 +26,7 @@ function ProjectList() {
               >
                 {project.image && (
                   <Image
-                    src={project.image}
+                    src={withBasePath(project.image)}
                     alt=""
                     width={600}
                     height={300}
@@ -62,7 +63,7 @@ export default async function ProjectsPage({ params }: { params: Promise<{ id?: 
       <h1 className="text-3xl font-bold mb-8 wrap-anywhere dark:text-white">{project.title}</h1>
       {project.image && (
         <Image
-          src={project.image}
+          src={withBasePath(project.image)}
           alt={project.title}
           width={1000}
           height={400}
@@ -73,7 +74,7 @@ export default async function ProjectsPage({ params }: { params: Promise<{ id?: 
       {project.link && (
         <div className="flex gap-4 mt-6">
           <a
-            href={project.link}
+            href={withBasePath(project.link)}
             target="_blank"
             rel="noopener noreferrer"
             className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700"

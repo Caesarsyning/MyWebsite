@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { blogs } from "@/data/portfolio";
+import { withBasePath } from "@/lib/site-path";
 
 export const dynamicParams = false;
 
@@ -29,7 +30,7 @@ export default async function BlogsPage({ params }: { params: Promise<{ id?: str
               {blog.image && (
                 <Link href={`/blogs/${blog.id}/`}>
                   <Image
-                    src={blog.image}
+                    src={withBasePath(blog.image)}
                     alt={blog.title}
                     width={600}
                     height={300}
@@ -69,7 +70,7 @@ export default async function BlogsPage({ params }: { params: Promise<{ id?: str
       </header>
       {blog.image && (
         <Image
-          src={blog.image}
+          src={withBasePath(blog.image)}
           alt={blog.title}
           width={1000}
           height={400}

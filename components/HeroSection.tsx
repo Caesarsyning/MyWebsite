@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ReactNode } from "react";
+import { withBasePath } from "@/lib/site-path";
 
 type HeroSectionProps = {
   image?: string;
@@ -14,7 +15,7 @@ export default function HeroSection({ image, title, children }: HeroSectionProps
       {image &&
         <div className="relative w-full h-56 md:h-72 lg:h-80">
           <Image
-            src={image}
+            src={withBasePath(image)}
             alt={title}
             fill
             className="object-cover"

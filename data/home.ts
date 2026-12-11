@@ -1,6 +1,6 @@
 export const NAME = "Caesar Ning";
 export const JOB_TITLE = "SWE @ PSC Biotech";
-export const BIO = `Hi, I'm Caesar. I build compliance and automation tools at PSC Biotech. I graduated from the University of Virginia in 2024 with a B.A. in Computer Science and a B.S. in Commerce, concentrating in Finance. My goal is to build software that gives people time back in their day. Outside of work, I enjoy taking photos, editing videos, and catching a movie or a basketball game.`;
+export const BIO = `Hi, I'm Caesar. I work as a software developer at PSC Biotech. I graduated from the University of Virginia in 2024 with a B.A. in Computer Science and a B.S. in Commerce, concentrating in Finance. I want to help move technology forward by building, testing, and refining software and hardware that solve everyday problems. Outside of work, I enjoy taking photos, editing videos, and catching a movie or a basketball game.`;
 export const LINKS = {
     linkedin: "https://linkedin.com/in/caesar-ning",
     email: "mailto:caesarsyning@gmail.com",
@@ -48,28 +48,32 @@ export const EDUCATION = [
 
 export const EXPERIENCES = [
     {
-        title: "Software Engineer @ PSC Biotech",
+        title: "Software Engineer",
+        employer: "PSC Biotech",
         time: "Oct 2024 – Present",
-        location: "Pomona, California, United States",
+        location: "Pomona, California",
         description:
             "Full-time role working on software solutions for biotech compliance and automation.",
     },
     {
-        title: "Software Engineer @ theCourseForum",
+        title: "Software Engineer",
+        employer: "theCourseForum",
         time: "Oct 2022 – May 2024",
         location: "University of Virginia",
         description:
             "Developed features using JavaScript and Django. Improved system reliability and performance.",
     },
     {
-        title: "Software Engineer Intern @ RevArt",
+        title: "Software Engineer Intern",
+        employer: "RevArt",
         time: "May 2023 – Jul 2023",
         location: "Santa Clara, CA · Remote",
         description:
             "Built front-end components with TypeScript and React.js, supporting digital art platform features.",
     },
     {
-        title: "Teaching Assistant @ University of Virginia",
+        title: "Teaching Assistant",
+        employer: "University of Virginia",
         time: "Jan 2023 – May 2023",
         location: "Charlottesville, VA",
         description:
