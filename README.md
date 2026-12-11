@@ -1,6 +1,6 @@
 # Caesar Ning’s portfolio
 
-This Next.js portfolio shows my bio, contact links, and work experience timeline. The Projects page lists my projects and links to a detail page for each one.
+This Next.js portfolio shows my bio, contact links, and work experience timeline.
 
 ## Run locally
 
