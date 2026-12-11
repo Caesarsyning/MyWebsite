@@ -3,18 +3,16 @@ import Link from "next/link";
 import { useState } from "react";
 import { navItems } from "@/data/layout";
 
-export default function Navbar() {
+export default function Navbar({ name }: { name: string }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="w-full max-w-6xl bg-white dark:bg-gray-800 shadow-md rounded-xl px-6 py-4">
+    <nav aria-label="Main" className="w-full max-w-6xl bg-white dark:bg-gray-800 shadow-md rounded-xl px-6 py-4">
       <div className="flex flex-wrap items-center justify-between">
-        {/* Brand */}
-        <Link href="/" className="text-2xl font-semibold text-gray-900 dark:text-white">
-          Caesar Ning
+        <Link href="/" onClick={() => setIsOpen(false)} className="text-2xl font-semibold text-gray-900 dark:text-white">
+          {name}
         </Link>
 
-        {/* Mobile menu button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
           type="button"
@@ -24,7 +22,7 @@ export default function Navbar() {
           aria-controls="navbar-default"
           aria-expanded={isOpen}
         >
-          <span className="sr-only">Open main menu</span>
+          <span className="sr-only">Main menu</span>
           <svg
             className="w-5 h-5"
             aria-hidden="true"
@@ -42,7 +40,6 @@ export default function Navbar() {
           </svg>
         </button>
 
-        {/* Nav links */}
         <div
           className={`${isOpen ? "block" : "hidden"} w-full md:block md:w-auto`}
           id="navbar-default"
@@ -52,6 +49,7 @@ export default function Navbar() {
               <li key={item.label}>
                 <Link
                   href={item.href}
+                  onClick={() => setIsOpen(false)}
                   className="block py-2 px-3 rounded md:p-0 text-gray-900 dark:text-white hover:text-blue-600 md:hover:text-blue-600"
                 >
                   {item.label}

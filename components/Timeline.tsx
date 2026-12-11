@@ -8,7 +8,7 @@ type TimelineEntry = {
 
 export default function Timeline({ entries, label }: { entries: TimelineEntry[]; label: string }) {
   return (
-    <ol aria-label={label} className="-mx-6 py-2 sm:mx-0">
+    <ol aria-label={label} className="py-2">
       {entries.map((entry) => (
         <li
           key={entry.title}
@@ -22,13 +22,13 @@ export default function Timeline({ entries, label }: { entries: TimelineEntry[];
             <span className="relative mt-[7px] size-2.5 rounded-full bg-blue-600 dark:bg-blue-400" />
           </span>
           <div className="min-w-0 max-w-2xl pb-8 group-last:pb-0">
-            <h2 className="text-base leading-6 font-semibold wrap-anywhere text-gray-900 dark:text-white sm:text-lg sm:leading-6">
+            <h3 className="text-base leading-6 font-semibold wrap-anywhere text-gray-900 dark:text-white sm:text-lg sm:leading-6">
               {entry.link ? (
                 <a href={entry.link} target="_blank" rel="noopener noreferrer" className="hover:underline">
                   {entry.title}
                 </a>
               ) : entry.title}
-            </h2>
+            </h3>
             {entry.location && <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">{entry.location}</p>}
             <p className="mt-2 text-sm leading-relaxed text-gray-700 dark:text-gray-300">{entry.description}</p>
           </div>

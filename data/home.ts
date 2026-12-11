@@ -33,22 +33,16 @@ export const EDUCATION = [
         title: "University of Virginia",
         time: "2021 – 2024",
         description: "B.A. in Computer Science & B.S. in Commerce (Finance concentration)",
-        image: "/images/uva_logo.png",
-        link: "",
     },
     {
         title: "Tung Wah Senior High School",
         time: "2017 – 2020",
         description: "High School",
-        image: "/images/tungwah_logo.png",
-        link: "",
     },
     {
         title: "Dongguan Foreign Language School",
         time: "2014 – 2017",
         description: "Middle School",
-        image: "/images/dgfls_logo.jpg",
-        link: "",
     },
 ];
 
@@ -59,7 +53,6 @@ export const EXPERIENCES = [
         location: "Pomona, California, United States",
         description:
             "Full-time role working on software solutions for biotech compliance and automation.",
-        image: "/images/psc_logo.jpeg",
     },
     {
         title: "Software Engineer @ theCourseForum",
@@ -67,7 +60,6 @@ export const EXPERIENCES = [
         location: "University of Virginia",
         description:
             "Developed features using JavaScript and Django. Improved system reliability and performance.",
-        image: "/images/thecourseforum_logo.jpeg",
     },
     {
         title: "Software Engineer Intern @ RevArt",
@@ -75,7 +67,6 @@ export const EXPERIENCES = [
         location: "Santa Clara, CA · Remote",
         description:
             "Built front-end components with TypeScript and React.js, supporting digital art platform features.",
-        image: "/images/revart_logo.jpeg",
     },
     {
         title: "Teaching Assistant @ University of Virginia",
@@ -83,7 +74,6 @@ export const EXPERIENCES = [
         location: "Charlottesville, VA",
         description:
             "Assisted students in Computer Systems & Organization course. Supported labs and grading.",
-        image: "/images/uva_logo.jpeg",
     },
 ];
 

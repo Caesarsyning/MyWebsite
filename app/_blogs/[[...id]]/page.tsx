@@ -26,15 +26,17 @@ export default async function BlogsPage({ params }: { params: Promise<{ id?: str
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {blogs.map((blog) => (
             <div key={blog.id} className="flex flex-col space-y-2">
-              <Link href={`/blogs/${blog.id}/`}>
-                <Image
-                  src={blog.image || "/images/uva_logo.jpeg"}
-                  alt={blog.title}
-                  width={600}
-                  height={300}
-                  className="w-full h-48 object-cover rounded-lg"
-                />
-              </Link>
+              {blog.image && (
+                <Link href={`/blogs/${blog.id}/`}>
+                  <Image
+                    src={blog.image}
+                    alt={blog.title}
+                    width={600}
+                    height={300}
+                    className="w-full h-48 object-cover rounded-lg"
+                  />
+                </Link>
+              )}
               <div className="flex items-center gap-3 text-xs text-gray-500 uppercase font-medium">
                 {blog.category && (
                   <span className="bg-gray-100 px-2 py-0.5 rounded text-gray-800">
