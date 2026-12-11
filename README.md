@@ -1,19 +1,22 @@
 # Caesar Ning’s portfolio
 
-This Next.js site builds to static HTML, CSS, JavaScript, and images. Content lives in the repository.
+This Next.js portfolio shows my bio, contact links, and work experience timeline. The Projects page lists my projects and links to a detail page for each one.
 
-## Develop and build
+## Run locally
 
-Install dependencies with `npm ci` and run `npm run dev` for local development.
-Run `npm run build` to generate `out/`. To preview the export, run
-`python3 -m http.server 8000 --directory out` and open `http://localhost:8000`.
-Deploy the contents of `out/` at the root of a static host.
+```sh
+git clone https://github.com/Caesarsyning/MyWebsite.git
+cd MyWebsite
+npm ci
+npm run dev
+```
 
-## Edit content
+Open [localhost:3000](http://localhost:3000).
 
-- Edit the bio and résumé in `data/home.ts`.
-- Add projects to `data/projects.json` and published posts to `data/blogs.json`. Their numeric IDs determine their permanent URLs. See `data/portfolio.ts` for the fields.
-- The hobbies page uses the interests in `data/home.ts` by default. Add entries to `data/hobbies.json` to supply a separate list.
-- Save images in `public/images/` and reference them as `/images/filename.jpg`.
+## Build the static site
 
-Rebuild and publish `out/` after changing content.
+Stop the dev server with `Ctrl+C`, then generate the site in `out/`.
+
+```sh
+npm run build
+```
